@@ -1,0 +1,305 @@
+@charset "UTF-8";
+
+/* =========================
+   RESET + BASE
+========================= */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-image: url("../img/perro2.jpg");
+}
+
+.aclonica-regular {
+  font-family: "Aclonica", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+
+/* =========================
+   LAYOUT GENERAL
+========================= */
+#contenedor {
+  width: 1900px;
+  height: 1200px;
+  background-color: #FFFFFF;
+  margin: 0 auto;
+}
+
+/* Header (barra azul) */
+#contenedor header {
+  width: 1900px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #D9FBFF;
+}
+
+#logo {
+  width: 200px;
+  height: 120px;
+  background-color: #D9FBFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+#logo img { width: 100px; height: 90px; }
+
+#contenedor header nav { flex: 1; height: auto; }
+
+/* Menú principal centrado */
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 40px;
+  width: max-content;      /* se ajusta a su contenido */
+  margin: 0 auto;          /* centrado dentro del nav */
+  padding-left: 0;
+  height: 100%;
+}
+/* pequeño ajuste hacia la izquierda */
+header nav ul { transform: translateX(-30px); }
+
+nav ul li {
+  width: 250px;
+  height: 60px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+ul li a {
+  color: #572902;
+  font-family: "Gill Sans","Gill Sans MT","Myriad Pro","DejaVu Sans Condensed",Helvetica,Arial,sans-serif;
+  text-decoration: none;
+  font-size: 30px;
+}
+ul li a:hover { color: #FFFFFF; text-decoration: none; }
+
+.btn-ordena { margin-left: 70px; background-color: #572902; }
+.btn-ordena a { font-weight: bold; color: #FFFFFF; }
+.btn-ordena:hover { background-color: #8B4513; }
+.btn-ordena:hover a { color: #FFFFFF; }
+
+/* Contenedor secundario genérico */
+#contenedor2 { width: 1700px; height: 800px; float: left; }
+
+/* Main genérico */
+#contenedor main {
+  height: 1200px;
+  width: 1900px;
+  background-color: #FFFFFF;
+  float: left;
+  color: #000;
+}
+
+/* Hero genérico (imagen) */
+#contenedor #contenedor2 .hero {
+  background-image: url(../img/Fondo.png);
+  background-color: #FFFFFF;
+}
+
+/* Texto principal */
+#contenedor main article {
+  font-family: "Aclonica", sans-serif;
+  width: 950px;
+  height: 1200px;
+  float: left;
+  padding: 20px;
+  font-size: 120px;
+  text-align: center;
+  margin-top: 100px;
+}
+article { text-align: center; margin-top: 0; }
+article h1 { font-size: 110px; color: #5C2C06; padding-bottom: 80px; }
+article p {
+  font-family: "Gill Sans","Gill Sans MT","Myriad Pro","DejaVu Sans Condensed",Helvetica,Arial,sans-serif;
+  font-size: 32px; color: #5C2C06; max-width: 630px; line-height: 1.3; margin: 0 auto 30px;
+}
+
+.btn-comenzar {
+  margin-top: 100px;
+  font-family: "Gill Sans","Gill Sans MT","Myriad Pro","DejaVu Sans Condensed",Helvetica,Arial,sans-serif;
+  display: inline-block;
+  background-color: #29698C;
+  color: #fff;
+  padding: 25px 50px;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 30px;
+  transition: background .3s;
+}
+.btn-comenzar:hover { background-color: #163C50; }
+
+#contenedor section { float: left; }
+.sec_perros { width: 1700px; height: 400px; background-color: #FF0004; }
+
+.sec_raza, .sec_raza2 {
+  width: 1900px; height: 540px; background-color: #FFFFFF;
+  display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 24px 24px 40px;
+}
+.sec_raza3 { width: 566.66px; height: 800px; background-color: #A6FFB8; }
+
+#contenedor aside { width: 200px; height: 800px; background-color: #FF7C09; float: left; }
+#contenedor footer { width: 1900px; height: 200px; background-color: #57AB00; float: left; }
+
+.m20 { margin-top: 20px; margin-bottom: 20px; }
+
+
+/* =========================
+   MENÚ (ACOMPAÑAMIENTOS / BEBIDAS)
+========================= */
+body.menu #contenedor2 { width: 100%; height: auto; float: none; }
+
+body.menu #contenedor2 .sec_raza,
+body.menu #contenedor2 .sec_raza2 {
+  height: 540px !important;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden; padding: 24px 24px 40px;
+}
+
+body.menu #contenedor2 .sec_raza .wrap,
+body.menu #contenedor2 .sec_raza2 .wrap {
+  width: 100%; max-width: 1600px; margin: 0 auto; position: relative; overflow: visible;
+}
+
+body.menu #contenedor2 .sec_raza .menu-head,
+body.menu #contenedor2 .sec_raza2 .menu-head {
+  position: relative; text-align: center; margin: 0 0 44px; padding-bottom: 16px;
+}
+body.menu #contenedor2 .sec_raza .menu-head h2,
+body.menu #contenedor2 .sec_raza2 .menu-head h2 {
+  font-family: "Aclonica", sans-serif; font-size: 36px; letter-spacing: 2px; color: #5C2C06; display: inline-block; margin: 0; padding: 0 16px;
+}
+body.menu #contenedor2 .sec_raza .menu-head::after,
+body.menu #contenedor2 .sec_raza2 .menu-head::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: #5C2C06; opacity: .45;
+}
+
+body.menu #contenedor2 .sec_raza .menu-grid,
+body.menu #contenedor2 .sec_raza2 .menu-grid {
+  --card: 260px;
+  list-style: none;
+  margin: 30px 0;
+  padding: 9px 40px;
+  display: grid;
+  grid-template-columns: repeat(5, var(--card));
+  justify-content: center;
+  column-gap: 64px;
+  row-gap: 50px;
+  align-items: start;
+}
+body.menu #contenedor2 .sec_raza .menu-grid .item,
+body.menu #contenedor2 .sec_raza2 .menu-grid .item {
+  display: flex; flex-direction: column; align-items: center;
+}
+body.menu #contenedor2 .sec_raza .menu-grid .item img,
+body.menu #contenedor2 .sec_raza2 .menu-grid .item img {
+  width: var(--card); height: var(--card); object-fit: cover; border-radius: 12px; display: block;
+}
+body.menu #contenedor2 .sec_raza .menu-grid .item-name,
+body.menu #contenedor2 .sec_raza2 .menu-grid .item-name {
+  margin-top: 12px; font: 600 22px/1.35 "Gill Sans","Gill Sans MT","Myriad Pro","DejaVu Sans Condensed",Helvetica,Arial,sans-serif;
+  color: #2d1a0a; text-align: center; word-break: break-word;
+}
+
+body.menu #contenedor2 .sec_raza .menu-next,
+body.menu #contenedor2 .sec_raza2 .menu-next {
+  position: absolute; right: -64px; top: 55%;
+  width: 56px; height: 56px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: #B67A46; color: #fff; text-decoration: none; font-size: 28px; line-height: 1; z-index: 10;
+}
+body.menu #contenedor2 .sec_raza .menu-next:hover,
+body.menu #contenedor2 .sec_raza2 .menu-next:hover { background: #8B4513; }
+
+body.menu #contenedor2 #acompanamientos .wrap { padding-top: 60px; }
+
+
+/* =========================
+   CONTACTO (CARD)
+========================= */
+#contenedor2 .contacto .contactosss { width: 950px; height: 1200px; }
+
+#contenedor2 .contacto .contactoss2 {
+  width: 950px; height: 1200px; background-color: #FFFFFF;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px;
+}
+
+.card-contacto {
+  width: min(560px, 92%); background: #2A6C83; color: #fff; border-radius: 12px;
+  padding: 26px 28px; box-shadow: 0 12px 24px rgba(0,0,0,.18); margin-bottom: 80px; text-align: left;
+}
+.card-contacto h2 {
+  font-family: "Aclonica", sans-serif; font-size: 60px; letter-spacing: 2px; margin: 0 0 12px; text-align: center;
+}
+
+.datos { list-style: none; margin: 0; padding: 0; display: grid; gap: 30px; }
+.datos li {
+  display: flex; align-items: center; gap: 10px;
+  font: 500 25px/1.45 "Gill Sans","Gill Sans MT","Myriad Pro","DejaVu Sans Condensed",Helvetica,Arial,sans-serif; color: #fff;
+}
+
+.ico { width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; font-size: 25px; box-shadow: 0 2px 6px rgba(0,0,0,.18); }
+.ico.pin  { background: #FFFFFF; }
+.ico.tel  { background: #FFFFFF; }
+.ico.time { background: #FFFFFF; }
+.ico.food { background: #FFFFFF; }
+
+.btn-mapa{
+  display: inline-block; margin-top: 40px; background: #B67A46; color: #fff;
+  padding: 30px 30px; border-radius: 50px; font-weight: 700; box-shadow: 0 8px 18px rgba(0,0,0,.15);
+  font-size: 30px; font-family: "Gill Sans","Gill Sans MT","Myriad Pro","DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+}
+.btn-mapa:hover { background: #8B4513; }
+
+#contenedor2 .contacto .contactoss2 .card-contacto {
+  padding-top: 70px !important; padding-bottom: 50px !important; min-height: 420px;
+}
+
+
+/* =========================
+   WHATSAPP (imagen + botón Atrás)
+========================= */
+#contenedor3 {
+  width: 1900px;
+  height: calc(1200px - 120px);  /* descuenta header global */
+  float: left;
+}
+#contenedor3 .about {
+  position: relative; width: 100%; height: 100%;
+  background: url("../img/whatsaap.jpg") center center / cover no-repeat;
+}
+#contenedor3 .about-hero { display: none; }
+
+/* Botón Atrás */
+.btn-volver{
+  position: absolute;
+  background: #ffffff; color: #111111; border: 1px solid #111111;
+  text-decoration: none; padding: 20px 42px; border-radius: 9999px;
+  font-weight: 700; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-shadow: 0 6px 14px rgba(0,0,0,.08);
+  transition: background-color .15s ease, transform .15s ease;
+}
+.btn-volver:hover { background: #f5f5f5; }
+
+/* Página whatsapp sin barra azul */
+.wh-page #contenedor header { display: none !important; }
+.wh-page #contenedor3 { height: 1200px; }
+.wh-page .btn-volver { top: 55px; right: 270px; left: auto; }
+
+
+/* =========================
+   FIX SOLO PARA HOME (index)
+   — asegura que el hero cubra hasta el borde inferior —
+========================= */
+.index #contenedor { overflow: hidden; }
+.index #contenedor #contenedor2 .hero{
+  height: calc(1200px - 120px) !important;      /* 1080px exactos */
+  background: url(../img/Fondo.png) right center / cover no-repeat #FFFFFF !important;
+}
